@@ -91,9 +91,9 @@
   "title": "[17.0][ADD] mail_message_import",
   "url": "https://github.com/OCA/social/pull/1965",
   "repo": "OCA/social",
-  "state": "open",
+  "state": "closed",
   "opened": "2026-11-04",
-  "merged": null
+  "merged": "2026-12-09"
  },
  {
   "title": "[17.0][ADD] ai_message_import, ai_message_import_purchase, ai_message_import_sale",
