@@ -1,4 +1,4 @@
-<img src="img/aquarium.svg" width="100%" alt="Oliver García&#x27;s GitHub as an aquarium: 147 fish, one per day with contributions in the last year; 61 creatures, one per pull request; 20 corals, one per repository.">
+<img src="img/aquarium.svg" width="100%" alt="Oliver García&#x27;s GitHub as an aquarium: 148 fish, one per day with contributions in the last year; 61 creatures, one per pull request; 20 corals, one per repository.">
 
 **Hi, I'm Oliver** 👋 Odoo developer at [Binhex](https://github.com/BinhexTeam) and contributor to the [OCA](https://github.com/OCA).
 
