@@ -147,9 +147,9 @@
   "title": "[18.0][ADD] mail_message_import_whatsapp",
   "url": "https://github.com/OCA/social/pull/1962",
   "repo": "OCA/social",
-  "state": "open",
+  "state": "closed",
   "opened": "2026-11-03",
-  "merged": null
+  "merged": "2026-12-23"
  },
  {
   "title": "[17.0][ADD] mail_message_import_email",
