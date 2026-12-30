@@ -1,5 +1,13 @@
 [
  {
+  "title": "[18.0][ADD] mail_message_import_email",
+  "url": "https://github.com/OCA/mail/pull/409",
+  "repo": "OCA/mail",
+  "state": "open",
+  "opened": "2026-12-29",
+  "merged": null
+ },
+ {
   "title": "[18.0][IMP] business_requirement: notify new reviewers",
   "url": "https://github.com/OCA/business-requirement/pull/415",
   "repo": "OCA/business-requirement",
@@ -163,7 +171,7 @@
   "title": "[18.0][ADD] mail_message_import_email",
   "url": "https://github.com/OCA/social/pull/1960",
   "repo": "OCA/social",
-  "state": "open",
+  "state": "closed",
   "opened": "2026-11-03",
   "merged": null
  },
